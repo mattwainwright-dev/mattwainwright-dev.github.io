@@ -670,10 +670,31 @@ footer p {
     0 0 14px rgba(0, 245, 255, 0.3);
 }
 
+.philosophy-motto {
+  margin: 0 auto;
+  color: #fff;
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+  line-height: 1.65;
+  text-align: center;
+}
+
+.philosophy-motto > p {
+  margin: 0;
+}
+
+.philosophy-motto strong {
+  color: #00ffff;
+  font-weight: 700;
+}
+
 .philosophy-cards {
   display: flex;
   gap: 2rem;
   margin-top: 2.5rem;
+}
+
+.philosophy-motto + .philosophy-cards {
+  margin-top: 1.25rem;
 }
 
 .philosophy-cards[hidden] {
